@@ -1,0 +1,18 @@
+{
+    "testcase": "FemaleRegistrationfrm",
+    "url": "https://demoqa.com/automation-practice-form",
+    "firstname": "Shashank",
+    "lastname": "KC",
+    "email": "shasha@gmail.com",
+    "gender": "Female",
+    "phonenumber": "9113913017",
+    "year": "2000",
+    "month": "May",
+    "day": "31",
+    "subject": "Maths",
+    "hobbies": ["Reading","Music"],
+    "file": "uploadfile/playwright.txt",
+    "currentaddress": "Hyderabad",
+    "state": "Rajastan",
+    "city": "Jaipur"
+}

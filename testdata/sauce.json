@@ -1,0 +1,25 @@
+[{
+    "id":1,
+    "url":"https://www.saucedemo.com/",
+    "username":"standard-user",
+    "password":"secret_sauce",
+    "aasrtion":"https://www.saucedemo.com/inventory.html"
+
+},
+{
+    "id":2,
+    "url":"https://www.saucedemo.com/",
+    "username":"problem-user",
+    "password":"secret_sauce",
+    "aasrtion":"https://www.saucedemo.com/inventory.html"
+
+},
+{
+    "id":3,
+    "url":"https://www.saucedemo.com/",
+    "username":"performance_glitch_user",
+    "password":"secret_sauce",
+    "aasrtion":"https://www.saucedemo.com/inventory.html"
+
+}
+]
